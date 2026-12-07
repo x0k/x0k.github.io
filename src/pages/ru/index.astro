@@ -6,7 +6,7 @@ import { getYearsSinceDate } from "@/lib/date";
 import Hero from "@/components/hero.astro";
 import ContentBlock from "@/components/content-block.astro";
 import Layout from "@/layouts/landing.astro";
-import TopProjects from '@/containers/top-projects.astro';
+import TopProjects from "@/containers/top-projects.astro";
 
 const currentPage = Page.Resume;
 ---
@@ -19,12 +19,16 @@ const currentPage = Page.Resume;
   <div class="grid grid-cols-1 md:grid-cols-2 gap-20 print:gap-8">
     <ContentBlock title="Общая информация">
       <p>
-        Эл. почта: <a class="link" target="_blank" href={`mailto:${EMAIL}`}
-          >{EMAIL}</a
-        >
+        Эл. почта:{" "}
+        <a class="link" target="_blank" href={`mailto:${EMAIL}`}>
+          {EMAIL}
+        </a>
       </p>
       <p>
-        GitHub: <a class="link" target="_blank" href={GITHUB_LINK}>x0k</a>
+        GitHub:{" "}
+        <a class="link" target="_blank" href={GITHUB_LINK}>
+          x0k
+        </a>
       </p>
       <p>Возраст: {getYearsSinceDate(BIRTHDAY)}</p>
     </ContentBlock>
@@ -80,8 +84,8 @@ const currentPage = Page.Resume;
             <div class="text-lg font-black">
               Прохождение военной службы по призыву
             </div>
-            Реализовал несколько проектов (Electron, Excel VBA), нашел время почитать
-            профильную литературу.
+            Реализовал несколько проектов (Electron, Excel VBA), нашел время
+            почитать профильную литературу.
           </div>
           <hr />
         </li>

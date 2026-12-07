@@ -14,6 +14,7 @@ infra:
   - githubPages
 npmPackage: "@json-table/core"
 ---
+
 An application for presenting any JSON data in a tabular format.
 
 This format makes the data accessible for a wide range of users, including non-programmers.

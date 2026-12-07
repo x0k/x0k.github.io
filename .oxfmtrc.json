@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "astro": true,
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    ".astro/**",
+    "dist/**",
+    "project.inlang/cache/**",
+    "src/paraglide/**"
+  ]
+}

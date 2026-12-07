@@ -7,7 +7,7 @@ c:
   pnpm check
 
 f:
-  pnpm prettier --write .
+  pnpm fmt
 
 s:
   pnpm astro sync

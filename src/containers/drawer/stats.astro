@@ -2,7 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 
 import { isDefined } from "@/lib/guards";
-import * as m from '@/paraglide/messages'
+import * as m from "@/paraglide/messages";
 
 import {
   STACK_TO_ICON,
@@ -26,8 +26,8 @@ const langs = Array.from(
     projects
       .filter((p) => !p.data.archived)
       .flatMap((p) => p.data.languages)
-      .sort()
-  )
+      .sort(),
+  ),
 );
 
 const stack = Array.from(
@@ -37,8 +37,8 @@ const stack = Array.from(
       .map((p) => p.data.stack)
       .filter(isDefined)
       .flat()
-      .sort()
-  )
+      .sort(),
+  ),
 );
 
 const infra = Array.from(
@@ -48,8 +48,8 @@ const infra = Array.from(
       .map((p) => p.data.infra)
       .filter(isDefined)
       .flat()
-      .sort()
-  )
+      .sort(),
+  ),
 );
 ---
 

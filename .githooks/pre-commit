@@ -1,0 +1,24 @@
+#!/bin/sh
+set -e
+
+if [ ! -x ./node_modules/.bin/oxfmt ]; then
+  echo "oxfmt not found. Run 'pnpm install' first." >&2
+  exit 1
+fi
+
+files=$(
+  git diff --cached --name-only --diff-filter=ACMR \
+    | grep -E '\.(astro|css|graphql|gql|htm|html|xhtml|js|jsx|cjs|mjs|json|jsonc|json5|less|md|markdown|mdx|pcss|postcss|scss|svelte|toml|ts|tsx|cts|mts|vue|ya?ml)$' \
+    | grep -vE '(^|/)(pnpm-lock\.yaml|package-lock\.json|yarn\.lock)$' \
+    || true
+)
+
+[ -z "$files" ] && exit 0
+
+printf '%s\n' "$files" | while IFS= read -r file; do
+  ./node_modules/.bin/oxfmt "$file"
+done
+
+printf '%s\n' "$files" | while IFS= read -r file; do
+  git add -- "$file"
+done

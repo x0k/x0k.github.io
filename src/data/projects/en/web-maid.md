@@ -11,6 +11,7 @@ languages:
 stack:
   - react
 ---
+
 A browser extension for running user scripts on demand.
 
 It allows automating various tasks in the browser without the need to develop separate extensions.

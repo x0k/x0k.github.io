@@ -11,19 +11,21 @@ import { getLocale } from "@/paraglide/runtime";
 
 const currentPage = Page.Projects;
 const projects = await getCollection("projects", (e) =>
-  e.id.startsWith(getLocale())
+  e.id.startsWith(getLocale()),
 );
 const sorted = projects.sort(
-  (a, b) => b.data.createdAt.getTime() - a.data.createdAt.getTime()
+  (a, b) => b.data.createdAt.getTime() - a.data.createdAt.getTime(),
 );
 const stats = await getReposStarts(
   github,
-  projects.map((p) => p.data.source).filter((s): s is string => s !== undefined)
+  projects
+    .map((p) => p.data.source)
+    .filter((s): s is string => s !== undefined),
 );
 const npmDownloads = await Promise.all(
   sorted.map(({ data: { npmPackage } }) =>
-    npmPackage ? getPackageLastWeekDownloads(npmPackage) : 0
-  )
+    npmPackage ? getPackageLastWeekDownloads(npmPackage) : 0,
+  ),
 );
 ---
 
@@ -32,13 +34,11 @@ const npmDownloads = await Promise.all(
     <Fragment slot="title"> Projects </Fragment>
     <Fragment slot="subtitle"> With open source and/or public access </Fragment>
   </Hero>
-  {
-    sorted.map((p, i) => (
-      <Project
-        project={p}
-        npmDownloads={npmDownloads[i]}
-        stars={stats[p.data.source ?? ""]}
-      />
-    ))
-  }
+  {sorted.map((p, i) => (
+    <Project
+      project={p}
+      npmDownloads={npmDownloads[i]}
+      stars={stats[p.data.source ?? ""]}
+    />
+  ))}
 </Layout>

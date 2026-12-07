@@ -17,7 +17,7 @@ function parseLink(link: string) {
 
 export async function getTopStarredActualRepos(
   client: Octokit,
-  { username, topN = 5, perPage = 50 }: GetTopRatedReposOptions
+  { username, topN = 5, perPage = 50 }: GetTopRatedReposOptions,
 ) {
   const { data: repos } = await client.repos.listForUser({
     username,
@@ -32,7 +32,7 @@ export async function getTopStarredActualRepos(
 
 export async function getReposStarts(
   client: Octokit,
-  repos: string[]
+  repos: string[],
 ): Promise<Record<string, number>> {
   const result: Record<string, number> = {};
   await Promise.all(
@@ -48,7 +48,7 @@ export async function getReposStarts(
         return;
       }
       result[repo] = stargazers_count;
-    })
+    }),
   );
   return result;
 }

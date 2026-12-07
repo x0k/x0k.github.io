@@ -1,5 +1,5 @@
 ---
-import { Page } from '@/shared';
+import { Page } from "@/shared";
 
 import Content from "@/components/content.astro";
 import Layout from "@/containers/root.astro";
@@ -9,8 +9,9 @@ interface Props {
   currentPage: Page;
 }
 
-const { currentPage } = Astro.props
+const { currentPage } = Astro.props;
 ---
+
 <Layout currentPage={currentPage}>
   <Drawer currentPage={currentPage}>
     <Content>

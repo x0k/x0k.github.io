@@ -14,6 +14,7 @@ infra:
   - docker
   - opentofu
 ---
+
 Discord bot для игроков и аутфитов [PlanetSide 2](https://www.planetside2.com).
 
 Основная задача бота - вовлечь игроков в деятельность аутфитов.

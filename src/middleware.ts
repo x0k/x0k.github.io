@@ -1,4 +1,4 @@
-import { defineMiddleware } from 'astro:middleware';
+import { defineMiddleware } from "astro:middleware";
 
 import { paraglideMiddleware } from "./paraglide/server.js";
 

@@ -1,10 +1,10 @@
 {
-    "$schema": "https://inlang.com/schema/inlang-message-format",
-    "fullName": "Красильников Р.Б.",
-    "resumePageTitle": "Резюме",
-    "projectsPageTitle": "Проекты",
-    "programmingLanguages": "Языки",
-    "technologyStacks": "Технологии",
-    "infrastructure": "Инфраструктура",
-    "goToProjects": "Перейти к проектам"
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "fullName": "Красильников Р.Б.",
+  "resumePageTitle": "Резюме",
+  "projectsPageTitle": "Проекты",
+  "programmingLanguages": "Языки",
+  "technologyStacks": "Технологии",
+  "infrastructure": "Инфраструктура",
+  "goToProjects": "Перейти к проектам"
 }

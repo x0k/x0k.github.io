@@ -21,10 +21,16 @@ const currentPage = Page.Resume;
   <div class="grid grid-cols-1 md:grid-cols-2 gap-20 print:gap-8">
     <ContentBlock title="General information">
       <p>
-        Email: <a class="link" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        Email:{" "}
+        <a class="link" href={`mailto:${EMAIL}`}>
+          {EMAIL}
+        </a>
       </p>
       <p>
-        GitHub: <a class="link" href={GITHUB_LINK}>x0k</a>
+        GitHub:{" "}
+        <a class="link" href={GITHUB_LINK}>
+          x0k
+        </a>
       </p>
       <p>Age: {getYearsSinceDate(BIRTHDAY)}</p>
     </ContentBlock>
@@ -78,8 +84,8 @@ const currentPage = Page.Resume;
         <div class="timeline-end mb-10">
           <time class="font-mono italic">December 2021 - December 2022</time>
           <div class="text-lg font-black">Military Service</div>
-          Completed several projects (Electron, Excel VBA) and found time to read
-          professional literature.
+          Completed several projects (Electron, Excel VBA) and found time to
+          read professional literature.
         </div>
         <hr />
       </li>

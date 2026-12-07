@@ -1,5 +1,5 @@
-import { Octokit } from '@octokit/rest';
-import { GIT_HUB_TOKEN } from 'astro:env/server'
+import { Octokit } from "@octokit/rest";
+import { GIT_HUB_TOKEN } from "astro:env/server";
 
 export enum Page {
   Resume = "/",
@@ -12,5 +12,5 @@ export const GITHUB_USERNAME = "x0k";
 export const GITHUB_LINK = `https://github.com/${GITHUB_USERNAME}`;
 
 export const github = new Octokit({
-  auth: GIT_HUB_TOKEN
-})
+  auth: GIT_HUB_TOKEN,
+});
