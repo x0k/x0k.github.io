@@ -10,7 +10,6 @@ languages:
   - typescript
 stack:
   - svelte
-  - astro
 infra:
   - docker
   - nix
